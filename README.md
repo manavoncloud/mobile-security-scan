@@ -1,12 +1,14 @@
 # mobile-security-scan
 
+[![npm version](https://img.shields.io/npm/v/mobile-security-scan)](https://www.npmjs.com/package/mobile-security-scan) [![license: MIT](https://img.shields.io/npm/l/mobile-security-scan)](LICENSE) [![node](https://img.shields.io/node/v/mobile-security-scan)](https://nodejs.org)
+
 **An AI-agent skill that checks a USB-connected phone for malware, spyware and stalkerware, shows what each app can learn about you and where data goes, researches what it finds on the web, and writes a clear report.**
 
 Connect your Android phone (iPhone support is early), tell your AI agent *"scan my phone"*, and it does the rest: it reads the phone with **read-only** commands, opens app files on your computer, looks up who makes each app, and **researches every finding live on the web**, with sources. You get one printable, shareable HTML report with a plain-language verdict.
 
-It works with agents that read skills: the installer detects Claude Code, Codex, Gemini CLI and Antigravity, and any other agent that can read files and run shell commands can use it through `--dir`. Early release (0.9.0).
+It works with agents that read skills: the installer detects Claude Code, Codex, Gemini CLI and Antigravity, and any other agent that can read files and run shell commands can use it through `--dir`. Version 1.0.0: the Android scanner is tested on real phones; iPhone support is early.
 
-![The result page: a verdict, tick-box actions and a lab-style test table](docs/report-verdict.png)
+![The result page: a verdict, tick-box actions and a lab-style test table](https://raw.githubusercontent.com/manavoncloud/mobile-security-scan/main/docs/report-verdict.png)
 
 ## Why it is different
 - **Read-only, enforced.** Nothing is installed on or changed on the phone. Every command passes a guard that allows only known read-only commands, and each scan writes `commands.log` as proof. [Details](#built-in-safety)
@@ -99,14 +101,14 @@ Permissions are only the start. An app with ordinary permissions can still use w
 
 The report's **What apps can learn about you** table shows, from each app's code, what it can read and whether it carries the machinery to act on it (experiment tools, pricing terms, session replay).
 
-![A table of which apps can read which kinds of information](docs/report-data-access.png)
+![A table of which apps can read which kinds of information](https://raw.githubusercontent.com/manavoncloud/mobile-security-scan/main/docs/report-data-access.png)
 
 **This shows what an app is able to do, not what it does with it.** Large apps read these signals for ordinary reasons (tuning speed on weak phones, fraud checks), and some of the code may come from third-party libraries bundled inside the app. The skill labels evidence as strong, likely or a weak hint, says when an innocent explanation exists, and never writes "manipulates" or "steals" on its own authority. To go from suspicion to evidence it carries a **price-probe protocol** you and your agent can run: change one factor at a time, measure the natural noise first, swap accounts to separate cause from luck, and record the result in the report as an experiment. See [`references/manipulation.md`](skills/mobile-security-scan/references/manipulation.md).
 
 ## Research, with sources
 After the scan, your agent turns each finding into a question, searches the web, reads the pages, and records the answer with its sources, a verdict (explained, concerning, unresolved or nothing found) and a confidence. The importer refuses conclusions without a source. Rating changes need a reason, and the original rating stays visible.
 
-![A research entry: question, answer, verdict, sources and the searches that were run](docs/report-research.png)
+![A research entry: question, answer, verdict, sources and the searches that were run](https://raw.githubusercontent.com/manavoncloud/mobile-security-scan/main/docs/report-research.png)
 
 *Screenshots are from the share-safe copy of a scan of a test phone.*
 
@@ -149,7 +151,7 @@ A result of "nothing found" means no indicators were found by these checks. It i
 - **iPhone:** also Python 3 for the one-time setup.
 
 ## Status and limits
-Early release. Tested end to end on two real phones from different makers (Android 16 and Android 11), including ten real shopping, delivery and ride apps. Output formats still differ across phone makers and Android versions, so please [report problems](https://github.com/manavoncloud/mobile-security-scan/issues): a check that fails on your phone is reported as "not checked", never as clean.
+Version 1.0.0. The Android scanner is tested end to end on two real phones from different makers (Android 16 and Android 11), including ten real shopping, delivery and ride apps. Output formats still differ across phone makers and Android versions, so please [report problems](https://github.com/manavoncloud/mobile-security-scan/issues): a check that fails on your phone is reported as "not checked", never as clean.
 
 Known limits:
 - Android hides which app owns a network connection without root. The report shows exact per-app timing and volume, plus servers found in each app's code, and labels the strength of every claim.

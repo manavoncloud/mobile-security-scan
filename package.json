@@ -1,7 +1,7 @@
 {
   "name": "mobile-security-scan",
-  "version": "0.9.0",
-  "description": "AI-agent skill that scans a USB-connected Android phone (iPhone in early form) for malware, spyware and stalkerware, shows which apps can learn what about you and send data where, and researches findings live on the web. Read-only, zero setup.",
+  "version": "1.0.0",
+  "description": "AI-agent skill that scans a USB-connected phone for malware, spyware and stalkerware, shows what each app can learn about you, and researches findings live on the web. Read-only, zero setup.",
   "author": {
     "name": "manavoncloud",
     "url": "https://github.com/manavoncloud"
@@ -38,23 +38,32 @@
     "node": ">=18"
   },
   "keywords": [
-    "agent-skill",
-    "claude-skill",
-    "claude-code-plugin",
     "android",
+    "ios",
+    "adb",
     "malware",
     "spyware",
     "stalkerware",
     "mobile-security",
-    "adb",
+    "phone-security",
     "privacy",
-    "network-monitoring",
-    "ios",
-    "price-manipulation",
+    "security",
+    "apk",
+    "apk-analysis",
+    "forensics",
+    "tracker-detection",
     "dark-patterns",
-    "agent-skills"
+    "surveillance-pricing",
+    "ai-agent",
+    "agent-skill",
+    "claude-code",
+    "claude-code-plugin",
+    "codex",
+    "gemini-cli",
+    "antigravity"
   ],
   "publishConfig": {
-    "access": "public"
+    "access": "public",
+    "tag": "latest"
   }
 }

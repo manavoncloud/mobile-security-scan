@@ -1,7 +1,7 @@
 {
   "name": "mobile-security-scan",
-  "description": "Scan a USB-connected Android phone (iPhone in early form) for malware, spyware, stalkerware and risky apps, and see which apps send data and when. Read-only, zero setup; your agent researches makers live.",
-  "version": "0.9.0",
+  "description": "AI-agent skill that scans a USB-connected phone for malware, spyware and stalkerware, shows what each app can learn about you, and researches findings live on the web. Read-only, zero setup.",
+  "version": "1.0.0",
   "author": {
     "name": "manavoncloud",
     "url": "https://github.com/manavoncloud"
@@ -10,13 +10,15 @@
   "keywords": [
     "security",
     "android",
+    "ios",
     "malware",
     "spyware",
     "stalkerware",
     "privacy",
     "adb",
-    "pricing",
-    "dark-patterns"
+    "apk-analysis",
+    "dark-patterns",
+    "agent-skill"
   ],
   "homepage": "https://github.com/manavoncloud/mobile-security-scan",
   "repository": "https://github.com/manavoncloud/mobile-security-scan"

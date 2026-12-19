@@ -1,6 +1,6 @@
 {
   "name": "mobile-security-scan",
-  "version": "0.9.0",
+  "version": "1.0.0",
   "description": "Optional Node tooling for the mobile-security-scan skill (zero dependencies). Not published on its own.",
   "engines": {
     "node": ">=18"
