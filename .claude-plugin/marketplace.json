@@ -1,0 +1,26 @@
+{
+  "name": "mobile-security-scan",
+  "owner": {
+    "name": "manavoncloud",
+    "url": "https://github.com/manavoncloud"
+  },
+  "plugins": [
+    {
+      "name": "mobile-security-scan",
+      "source": "./",
+      "description": "Scan a USB-connected Android phone for malware, spyware and stalkerware, see what each app can learn about you and send where, and research findings live on the web. Read-only, zero setup.",
+      "version": "0.9.0",
+      "category": "security",
+      "keywords": [
+        "security",
+        "android",
+        "malware",
+        "privacy"
+      ],
+      "homepage": "https://github.com/manavoncloud/mobile-security-scan"
+    }
+  ],
+  "metadata": {
+    "description": "Security tools for checking your own phone: scan an Android device over USB for malware, spyware and privacy leaks."
+  }
+}

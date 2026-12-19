@@ -1,0 +1,25 @@
+# dependencies and build output
+node_modules/
+*.tgz
+
+# scan output: it describes a real phone and must never be committed
+mobile-scan-*/
+report.json
+report.html
+report-share-safe.html
+research.json
+research-queue.json
+accepted.json
+commands.log
+history/
+apks/
+*.apk
+*.aab
+
+# local tooling and OS noise
+.claude/
+.gstack/
+.DS_Store
+Thumbs.db
+*.log
+*.bak

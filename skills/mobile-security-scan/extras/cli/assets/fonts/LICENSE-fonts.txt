@@ -1,0 +1,1 @@
+OFL: IBM Plex fonts are SIL Open Font License 1.1 (https://github.com/IBM/plex/blob/master/LICENSE.txt)

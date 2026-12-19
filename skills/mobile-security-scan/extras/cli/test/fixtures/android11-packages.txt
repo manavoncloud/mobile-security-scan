@@ -1,0 +1,908 @@
+Packages:
+
+  Package [com.coloros.backuprestore] (8f4a788):
+    userId=10240
+    pkg=Package{666f521 com.coloros.backuprestore}
+    codePath=/data/app/BackupAndRestore
+    resourcePath=/data/app/BackupAndRestore
+    legacyNativeLibraryDir=/data/app/BackupAndRestore/lib
+    primaryCpuAbi=null
+    secondaryCpuAbi=null
+    versionCode=57807 minSdk=26 targetSdk=30
+    versionName=5.78.7
+    splits=[base]
+    apkSigningVersion=3
+    applicationInfo=ApplicationInfo{666f521 com.coloros.backuprestore}
+    flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_UNRESIZEABLE ALLOW_AUDIO_PLAYBACK_CAPTURE PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    queriesPackages=[]
+    dataDir=/data/user/0/com.coloros.backuprestore
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      com.coloros.statistics
+    timeStamp=2024-12-06 18:48:55
+    firstInstallTime=2024-12-06 18:48:55
+    lastUpdateTime=2024-12-06 18:48:55
+    signatures=PackageSignatures{10c9d46 version:3, signatures:[bc8692b5], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    declared permissions:
+      oplus.permission.PHONE_CLONE_DATA_MIGRATION: prot=signature, INSTALLED
+    install permissions:
+      com.oplus.permission.safe.AI_APP: granted=true
+      oplus.permission.OPLUS_COMPONENT_SAFE: granted=true
+      android.permission.CHANGE_NETWORK_STATE: granted=true
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.permission.INTERNET: granted=true
+      com.android.browser.permission.READ_HISTORY_BOOKMARKS: granted=true
+      com.oppo.permission.safe.SAU: granted=true
+      com.coloros.alarmclock.permission.ACCESS_PROVIDER: granted=true
+      android.permission.GET_PACKAGE_SIZE: granted=true
+      com.oppo.permission.safe.SECURITY: granted=true
+      android.permission.CHANGE_WIFI_STATE: granted=true
+
+  Package [com.google.android.youtube] (b439264):
+    userId=10153
+    pkg=Package{fb7fccd com.google.android.youtube}
+    codePath=/data/app/~~JHvo28vH7WaWCH6-K983DA==/com.google.android.youtube-KCz_pEXKTvSbzlu52wZ34Q==
+    resourcePath=/data/app/~~JHvo28vH7WaWCH6-K983DA==/com.google.android.youtube-KCz_pEXKTvSbzlu52wZ34Q==
+    legacyNativeLibraryDir=/data/app/~~JHvo28vH7WaWCH6-K983DA==/com.google.android.youtube-KCz_pEXKTvSbzlu52wZ34Q==/lib
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=null
+    versionCode=1552670144 minSdk=26 targetSdk=35
+    versionName=20.05.35
+    splits=[base, config.arm64_v8a, config.en, config.xxhdpi]
+    apkSigningVersion=3
+    applicationInfo=ApplicationInfo{fb7fccd com.google.android.youtube}
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ALLOW_BACKUP KILL_AFTER_RESTORE RESTORE_ANY_VERSION LARGE_HEAP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE HAS_DOMAIN_URLS PARTIALLY_DIRECT_BOOT_AWARE PRODUCT PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    queriesIntents=[Intent { act=android.intent.action.TTS_SERVICE }, Intent { act=com.android.vending.billing.InAppBillingService.BIND }, Intent { act=com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND }, Intent { act=android.media.action.IMAGE_CAPTURE }, Intent { act=android.intent.action.PICK dat=content://*/* typ=image/* }, Intent { act=android.intent.action.GET_CONTENT dat=content://*/* typ=image/* }, Intent { act=android.intent.action.VIEW }, Intent { act=android.support.customtabs.action.CustomTabsService }, Intent { act=android.speech.RecognitionService }, Intent { act=android.intent.action.SEND dat=content://*/* typ=text/plain }, Intent { act=android.intent.action.VIEW cat=[android.intent.category.BROWSABLE] dat=http://www.example.com/... }]
+    dataDir=/data/user/0/com.google.android.youtube
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      org.apache.http.legacy
+      android.ext.adservices
+      androidx.window.extensions
+      androidx.window.sidecar
+    usesLibraryFiles:
+      /system/framework/org.apache.http.legacy.jar
+    timeStamp=2025-02-28 02:49:18
+    firstInstallTime=2022-05-04 18:33:44
+    lastUpdateTime=2025-02-28 02:49:19
+    installerPackageName=com.android.vending
+    signatures=PackageSignatures{3eb4982 version:3, signatures:[7d3bce25], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ALLOW_BACKUP KILL_AFTER_RESTORE RESTORE_ANY_VERSION LARGE_HEAP ]
+    declared permissions:
+      com.google.android.youtube.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: prot=signature, INSTALLED
+      com.google.android.youtube.permission.C2D_MESSAGE: prot=signature, INSTALLED
+    install permissions:
+      com.google.android.c2dm.permission.RECEIVE: granted=true
+      android.permission.MODIFY_AUDIO_SETTINGS: granted=true
+      com.google.android.providers.gsf.permission.READ_GSERVICES: granted=true
+      com.google.android.youtube.permission.C2D_MESSAGE: granted=true
+      android.permission.SYSTEM_ALERT_WINDOW: granted=true
+
+  Package [com.coloros.apprecover] (8201893):
+    userId=10168
+    pkg=Package{1d970d0 com.coloros.apprecover}
+    codePath=/my_stock/priv-app/MDSService
+    resourcePath=/my_stock/priv-app/MDSService
+    legacyNativeLibraryDir=/my_stock/priv-app/MDSService/lib
+    primaryCpuAbi=null
+    secondaryCpuAbi=null
+    versionCode=53 minSdk=29 targetSdk=30
+    versionName=1.1.53
+    splits=[base]
+    apkSigningVersion=3
+    applicationInfo=ApplicationInfo{1d970d0 com.coloros.apprecover}
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_UNRESIZEABLE ALLOW_AUDIO_PLAYBACK_CAPTURE PARTIALLY_DIRECT_BOOT_AWARE PRIVILEGED PRODUCT PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    queriesPackages=[]
+    dataDir=/data/user/0/com.coloros.apprecover
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      org.apache.http.legacy
+    usesLibraryFiles:
+      /system/framework/org.apache.http.legacy.jar
+    timeStamp=2022-05-04 18:34:11
+    firstInstallTime=2022-05-04 18:34:11
+    lastUpdateTime=2022-05-04 18:34:11
+    signatures=PackageSignatures{ad498c9 version:3, signatures:[bc8692b5], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    install permissions:
+      com.android.permission.INSTALL_EXISTING_PACKAGES: granted=true
+      android.permission.INSTALL_PACKAGES: granted=true
+      android.permission.BLUETOOTH: granted=true
+      android.permission.INTERNET: granted=true
+      com.oppo.permission.safe.LOG: granted=true
+      com.oppo.permission.safe.SAU: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.INTERACT_ACROSS_USERS: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+      android.permission.QUERY_ALL_PACKAGES: granted=true
+      oppo.permission.OPPO_COMPONENT_SAFE: granted=true
+      android.permission.WAKE_LOCK: granted=true
+
+  Package [com.coloros.onekeylockscreen] (904f885):
+    userId=10245
+    pkg=Package{6b486da com.coloros.onekeylockscreen}
+    codePath=/data/app/OneKeyLockScreen
+    resourcePath=/data/app/OneKeyLockScreen
+    legacyNativeLibraryDir=/data/app/OneKeyLockScreen/lib
+    primaryCpuAbi=null
+    secondaryCpuAbi=null
+    versionCode=8000012 minSdk=25 targetSdk=30
+    versionName=8.0.12
+    splits=[base]
+    apkSigningVersion=3
+    applicationInfo=ApplicationInfo{6b486da com.coloros.onekeylockscreen}
+    flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    queriesPackages=[]
+    dataDir=/data/user/0/com.coloros.onekeylockscreen
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      com.coloros.statistics
+    timeStamp=2024-12-06 18:48:55
+    firstInstallTime=2024-12-06 18:48:55
+    lastUpdateTime=2024-12-06 18:48:55
+    signatures=PackageSignatures{290070b version:3, signatures:[bc8692b5], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    install permissions:
+      oplus.permission.OPLUS_COMPONENT_SAFE: granted=true
+      android.permission.QUERY_ALL_PACKAGES: granted=true
+      oppo.permission.OPPO_COMPONENT_SAFE: granted=true
+      com.oplus.permission.safe.LOG: granted=true
+    User 0: ceDataInode=327715 installed=true hidden=false suspended=false distractionFlags=0 stopped=true notLaunched=true enabled=0 ofs=0 instant=false virtual=false
+    overlay paths:
+      /my_heytap/overlay/GmsConfigOverlayCommon/GmsConfigOverlayCommon.apk
+      /my_heytap/overlay/GmsConfigOverlayComms/GmsConfigOverlayComms.apk
+      /my_heytap/overlay/GmsConfigOverlayGSA/GmsConfigOverlayGSA.apk
+      /product/overlay/GoogleExtServicesConfigOverlay.apk
+      /product/overlay/GooglePermissionControllerFrameworkOverlay.apk
+      /product/overlay/ModuleMetadataGoogleOverlay.apk
+      /product/overlay/framework-res__auto_generated_rro_product.apk
+      /vendor/overlay/FrameworkResOverlay/FrameworkResOverlay.apk
+
+  Package [com.google.android.googlequicksearchbox] (c3f8371):
+    userId=10135
+    pkg=Package{b7d9556 com.google.android.googlequicksearchbox}
+    codePath=/data/app/~~nTx5ECRiyo0ws8STGX-4BA==/com.google.android.googlequicksearchbox-h11Rgu3SuOwyixvVdrqqFw==
+    resourcePath=/data/app/~~nTx5ECRiyo0ws8STGX-4BA==/com.google.android.googlequicksearchbox-h11Rgu3SuOwyixvVdrqqFw==
+    legacyNativeLibraryDir=/data/app/~~nTx5ECRiyo0ws8STGX-4BA==/com.google.android.googlequicksearchbox-h11Rgu3SuOwyixvVdrqqFw==/lib
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=armeabi-v7a
+    versionCode=301472682 minSdk=28 targetSdk=35
+    versionName=16.6.28.ve.arm64
+    splits=[base, config.xxhdpi, lens_ondevice_engine_feature_module]
+    apkSigningVersion=3
+    applicationInfo=ApplicationInfo{b7d9556 com.google.android.googlequicksearchbox}
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ALLOW_BACKUP KILL_AFTER_RESTORE RESTORE_ANY_VERSION LARGE_HEAP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE ALLOW_AUDIO_PLAYBACK_CAPTURE HAS_DOMAIN_URLS PARTIALLY_DIRECT_BOOT_AWARE PRIVILEGED PRODUCT PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    queriesPackages=[]
+    dataDir=/data/user/0/com.google.android.googlequicksearchbox
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      wear-sdk
+      org.apache.http.legacy
+      com.android.extensions.appfunctions
+      android.ext.adservices
+      androidx.window.extensions
+      androidx.window.sidecar
+      com.android.extensions.xr
+    usesLibraryFiles:
+      /system/framework/org.apache.http.legacy.jar
+    timeStamp=2025-02-27 14:53:57
+    firstInstallTime=2022-05-04 18:33:44
+    lastUpdateTime=2025-02-27 14:53:58
+    installerPackageName=com.android.vending
+    signatures=PackageSignatures{e7cf9d7 version:3, signatures:[e3ca78d8], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ALLOW_BACKUP KILL_AFTER_RESTORE RESTORE_ANY_VERSION LARGE_HEAP ]
+    declared permissions:
+      com.google.android.voicesearch.AUDIO_FILE_ACCESS: prot=signature, INSTALLED
+      com.google.android.googlequicksearchbox.permission.FINISH_GEL_ACTIVITY: prot=signature, INSTALLED
+      com.google.android.apps.now.CURRENT_ACCOUNT_ACCESS: prot=signature, INSTALLED
+      com.google.android.googlequicksearchbox.LAUNCH_WITH_RECORDED_AUDIO: prot=signature|privileged, INSTALLED
+      com.google.android.googlequicksearchbox.LAUNCH_FROM_DSP_HOTWORD: prot=signature|privileged, INSTALLED
+
+  Package [com.coloros.smartsidebar] (c5a2fa9):
+    userId=10177
+    pkg=Package{2a1f92e com.coloros.smartsidebar}
+    codePath=/my_stock/app/SmartSideBar
+    resourcePath=/my_stock/app/SmartSideBar
+    legacyNativeLibraryDir=/my_stock/app/SmartSideBar/lib
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=null
+    versionCode=8002047 minSdk=29 targetSdk=30
+    versionName=8.2.47
+    splits=[base]
+    apkSigningVersion=3
+    applicationInfo=ApplicationInfo{2a1f92e com.coloros.smartsidebar}
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE ALLOW_AUDIO_PLAYBACK_CAPTURE PARTIALLY_DIRECT_BOOT_AWARE PRODUCT PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    queriesPackages=[]
+    dataDir=/data/user/0/com.coloros.smartsidebar
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      com.coloros.statistics
+    timeStamp=2022-05-04 18:34:11
+    firstInstallTime=2022-05-04 18:34:11
+    lastUpdateTime=2022-05-04 18:34:11
+    signatures=PackageSignatures{774ccf version:3, signatures:[bc8692b5], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    declared permissions:
+      com.coloros.sidebar.permission.data: prot=signature, INSTALLED
+    install permissions:
+      android.permission.SYSTEM_ALERT_WINDOW: granted=true
+      com.coloros.floatassistant.permission.data: granted=true
+      com.oppo.permission.safe.APP_MANAGER: granted=true
+      com.oppo.permission.safe.PICTURE: granted=true
+      com.oppo.permission.safe.LOG: granted=true
+      com.oppo.permission.safe.SAU: granted=true
+      com.oppo.permission.safe.SECURITY: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      com.oppo.launcher.permission.READ_SETTINGS: granted=true
+      android.permission.VIBRATE: granted=true
+      android.permission.QUERY_ALL_PACKAGES: granted=true
+      oppo.permission.OPPO_COMPONENT_SAFE: granted=true
+
+  Package [com.google.android.onetimeinitializer] (c0929d5):
+    userId=10126
+    pkg=Package{a63e5ea com.google.android.onetimeinitializer}
+    codePath=/my_heytap/priv-app/GoogleOneTimeInitializer
+    resourcePath=/my_heytap/priv-app/GoogleOneTimeInitializer
+    legacyNativeLibraryDir=/my_heytap/priv-app/GoogleOneTimeInitializer/lib
+    primaryCpuAbi=null
+    secondaryCpuAbi=null
+    versionCode=30 minSdk=30 targetSdk=30
+    versionName=11-6684105
+    splits=[base]
+    apkSigningVersion=3
+    applicationInfo=ApplicationInfo{a63e5ea com.google.android.onetimeinitializer}
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVILEGED PRODUCT PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    dataDir=/data/user/0/com.google.android.onetimeinitializer
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    timeStamp=2022-05-04 18:33:44
+    firstInstallTime=2022-05-04 18:33:44
+    lastUpdateTime=2022-05-04 18:33:44
+    signatures=PackageSignatures{99260db version:3, signatures:[e3ca78d8], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    declared permissions:
+      com.google.android.onetimeinitializer.permission.ONE_TIME_INITIALIZED: prot=signature, INSTALLED
+    install permissions:
+      android.permission.CHANGE_COMPONENT_ENABLED_STATE: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      com.google.android.onetimeinitializer.permission.ONE_TIME_INITIALIZED: granted=true
+    User 0: ceDataInode=327773 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 ofs=0 instant=false virtual=false
+    overlay paths:
+      /my_heytap/overlay/GmsConfigOverlayCommon/GmsConfigOverlayCommon.apk
+      /my_heytap/overlay/GmsConfigOverlayComms/GmsConfigOverlayComms.apk
+      /my_heytap/overlay/GmsConfigOverlayGSA/GmsConfigOverlayGSA.apk
+      /product/overlay/GoogleExtServicesConfigOverlay.apk
+      /product/overlay/GooglePermissionControllerFrameworkOverlay.apk
+      /product/overlay/ModuleMetadataGoogleOverlay.apk
+      /product/overlay/framework-res__auto_generated_rro_product.apk
+      /vendor/overlay/FrameworkResOverlay/FrameworkResOverlay.apk
+      /my_product/overlay/framework_res_overlay.19663.apk
+
+  Package [com.coloros.gamespace] (41cc1d8):
+    userId=10186
+    pkg=Package{85e8931 com.coloros.gamespace}
+    codePath=/my_stock/app/GameSpace
+    resourcePath=/my_stock/app/GameSpace
+    legacyNativeLibraryDir=/my_stock/app/GameSpace/lib
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=null
+    versionCode=8001204 minSdk=29 targetSdk=30
+    versionName=8.1.204
+    splits=[base]
+    apkSigningVersion=3
+    applicationInfo=ApplicationInfo{85e8931 com.coloros.gamespace}
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_UNRESIZEABLE ALLOW_AUDIO_PLAYBACK_CAPTURE PARTIALLY_DIRECT_BOOT_AWARE PRODUCT PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    queriesPackages=[]
+    dataDir=/data/user/0/com.coloros.gamespace
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      com.coloros.statistics
+    timeStamp=2022-05-04 18:34:12
+    firstInstallTime=2022-05-04 18:34:12
+    lastUpdateTime=2022-05-04 18:34:12
+    signatures=PackageSignatures{af38816 version:3, signatures:[bc8692b5], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    declared permissions:
+      com.coloros.gamespace.activity.RecoverGameSpaceUIActivity: prot=signature|privileged, INSTALLED
+    install permissions:
+      android.permission.WRITE_SETTINGS: granted=true
+      android.permission.MODIFY_AUDIO_SETTINGS: granted=true
+      android.permission.CHANGE_NETWORK_STATE: granted=true
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.permission.BLUETOOTH: granted=true
+      android.permission.INTERNET: granted=true
+      com.oppo.permission.safe.LOG: granted=true
+      android.permission.BLUETOOTH_ADMIN: granted=true
+      com.oppo.permission.safe.PERSISTENT: granted=true
+      com.oppo.permission.safe.SECURITY: granted=true
+      android.permission.CHANGE_WIFI_STATE: granted=true
+
+  Package [com.coloros.healthcheck] (547411):
+    userId=10202
+    pkg=Package{578c976 com.coloros.healthcheck}
+    codePath=/my_stock/app/HealthCheck
+    resourcePath=/my_stock/app/HealthCheck
+    legacyNativeLibraryDir=/my_stock/app/HealthCheck/lib
+    primaryCpuAbi=null
+    secondaryCpuAbi=null
+    versionCode=8001005 minSdk=28 targetSdk=30
+    versionName=8.1.5
+    splits=[base]
+    apkSigningVersion=3
+    applicationInfo=ApplicationInfo{578c976 com.coloros.healthcheck}
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_UNRESIZEABLE ALLOW_AUDIO_PLAYBACK_CAPTURE PARTIALLY_DIRECT_BOOT_AWARE PRODUCT PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    queriesPackages=[]
+    dataDir=/data/user/0/com.coloros.healthcheck
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    timeStamp=2022-05-04 18:34:12
+    firstInstallTime=2022-05-04 18:34:12
+    lastUpdateTime=2022-05-04 18:34:12
+    signatures=PackageSignatures{913eb77 version:3, signatures:[bc8692b5], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    install permissions:
+      oplus.permission.OPLUS_COMPONENT_SAFE: granted=true
+      android.permission.MODIFY_AUDIO_SETTINGS: granted=true
+      android.permission.SYSTEM_ALERT_WINDOW: granted=true
+      android.permission.NFC: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.permission.BLUETOOTH: granted=true
+      com.oppo.permission.safe.SAU: granted=true
+      android.permission.BLUETOOTH_ADMIN: granted=true
+      com.oppo.permission.safe.SECURITY: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      com.oppo.permission.safe.SETTINGS: granted=true
+      android.permission.USE_FINGERPRINT: granted=true
+      android.permission.VIBRATE: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+      android.permission.USE_BIOMETRIC: granted=true
+      android.permission.QUERY_ALL_PACKAGES: granted=true
+
+  Package [com.google.android.configupdater] (d4fdc36):
+    userId=10122
+    pkg=Package{7dd6737 com.google.android.configupdater}
+    codePath=/my_heytap/priv-app/ConfigUpdater
+    resourcePath=/my_heytap/priv-app/ConfigUpdater
+    legacyNativeLibraryDir=/my_heytap/priv-app/ConfigUpdater/lib
+    primaryCpuAbi=null
+    secondaryCpuAbi=null
+    versionCode=30 minSdk=30 targetSdk=29
+    versionName=11-6684105
+    splits=[base]
+    apkSigningVersion=3
+    applicationInfo=ApplicationInfo{7dd6737 com.google.android.configupdater}
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVILEGED PRODUCT PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    queriesPackages=[]
+    dataDir=/data/user/0/com.google.android.configupdater
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesLibraries:
+      android.test.base
+    usesLibraryFiles:
+      /system/framework/android.test.base.jar
+    timeStamp=2022-05-04 18:33:44
+    firstInstallTime=2022-05-04 18:33:44
+    lastUpdateTime=2022-05-04 18:33:44
+    signatures=PackageSignatures{a41e4a4 version:3, signatures:[e3ca78d8], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    install permissions:
+      android.permission.DOWNLOAD_WITHOUT_NOTIFICATION: granted=true
+      com.google.android.providers.gsf.permission.READ_GSERVICES: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.UPDATE_CONFIG: granted=true
+    User 0: ceDataInode=327915 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 ofs=0 instant=false virtual=false
+    overlay paths:
+      /my_heytap/overlay/GmsConfigOverlayCommon/GmsConfigOverlayCommon.apk
+      /my_heytap/overlay/GmsConfigOverlayComms/GmsConfigOverlayComms.apk
+      /my_heytap/overlay/GmsConfigOverlayGSA/GmsConfigOverlayGSA.apk
+      /product/overlay/GoogleExtServicesConfigOverlay.apk
+      /product/overlay/GooglePermissionControllerFrameworkOverlay.apk
+
+  Package [com.google.ar.lens] (e6fd4b1):
+    userId=10247
+    pkg=Package{a51ad96 com.google.ar.lens}
+    codePath=/data/app/Google_Lens
+    resourcePath=/data/app/Google_Lens
+    legacyNativeLibraryDir=/data/app/Google_Lens/lib
+    primaryCpuAbi=null
+    secondaryCpuAbi=null
+    versionCode=1 minSdk=23 targetSdk=29
+    versionName=1.12.200728016
+    splits=[base]
+    apkSigningVersion=3
+    applicationInfo=ApplicationInfo{a51ad96 com.google.ar.lens}
+    flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    queriesPackages=[]
+    dataDir=/data/user/0/com.google.ar.lens
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesLibraries:
+      android.test.base
+    usesLibraryFiles:
+      /system/framework/android.test.base.jar
+    timeStamp=2024-12-06 18:48:56
+    firstInstallTime=2024-12-06 18:48:56
+    lastUpdateTime=2024-12-06 18:48:56
+    signatures=PackageSignatures{faecd17 version:3, signatures:[5c181395], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    install permissions:
+      com.google.android.providers.gsf.permission.READ_GSERVICES: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.GET_PACKAGE_SIZE: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.VIBRATE: granted=true
+      android.permission.WAKE_LOCK: granted=true
+    User 0: ceDataInode=327949 installed=true hidden=false suspended=false distractionFlags=0 stopped=true notLaunched=true enabled=0 ofs=0 instant=false virtual=false
+    overlay paths:
+      /my_heytap/overlay/GmsConfigOverlayCommon/GmsConfigOverlayCommon.apk
+      /my_heytap/overlay/GmsConfigOverlayComms/GmsConfigOverlayComms.apk
+      /my_heytap/overlay/GmsConfigOverlayGSA/GmsConfigOverlayGSA.apk
+      /product/overlay/GoogleExtServicesConfigOverlay.apk
+
+  Package [com.android.vending] (6b48504):
+    userId=10134
+    pkg=Package{7c0aed com.android.vending}
+    codePath=/data/app/~~DCCV4hy3Oiz8ukarVdVfEg==/com.android.vending-i_Qb3hlG92fpefTT5zCg4Q==
+    resourcePath=/data/app/~~DCCV4hy3Oiz8ukarVdVfEg==/com.android.vending-i_Qb3hlG92fpefTT5zCg4Q==
+    legacyNativeLibraryDir=/data/app/~~DCCV4hy3Oiz8ukarVdVfEg==/com.android.vending-i_Qb3hlG92fpefTT5zCg4Q==/lib
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=null
+    versionCode=85273420 minSdk=29 targetSdk=37
+    versionName=52.7.34-29 [0] [PR] 964418415
+    splits=[base, config.arm64_v8a, config.en, phonesky_data_loader, phonesky_data_loader.config.arm64_v8a]
+    apkSigningVersion=3
+    applicationInfo=ApplicationInfo{7c0aed com.android.vending}
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ALLOW_BACKUP RESTORE_ANY_VERSION ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_REQUEST_LEGACY_EXTERNAL_STORAGE HAS_DOMAIN_URLS PARTIALLY_DIRECT_BOOT_AWARE PRIVILEGED PRODUCT PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    queriesIntents=[Intent { act=androidx.window.extensions.layout.EngagementModeService }, Intent { act=android.intent.action.VIEW cat=[android.intent.category.BROWSABLE] dat=https:///... }, Intent { act=android.intent.action.VIEW cat=[android.intent.category.BROWSABLE] dat=https://www.example.com/... }, Intent { act=android.support.customtabs.action.CustomTabsService }, Intent { act=com.android.setupwizard.action.PARTNER_CUSTOMIZATION }, Intent { act=com.google.android.setupcompat.restore.restoreprogress.RESTORE_PROGRESS_SERVICE_ACTION }]
+    dataDir=/data/user/0/com.android.vending
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      org.apache.http.legacy
+      vendor.google.libraries.desktop.serviceability
+      android.ext.adservices
+      androidx.window.extensions
+      androidx.window.sidecar
+    usesLibraryFiles:
+      /system/framework/org.apache.http.legacy.jar
+    timeStamp=2026-08-21 17:46:45
+    firstInstallTime=2022-05-04 18:33:44
+    lastUpdateTime=2026-08-21 17:46:45
+    installerPackageName=com.android.vending
+    signatures=PackageSignatures{730d22 version:3, signatures:[e3ca78d8], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ALLOW_BACKUP RESTORE_ANY_VERSION ]
+    declared permissions:
+      com.android.vending.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: prot=signature, INSTALLED
+      com.android.vending.appdiscoveryservice.permission.ACCESS_APP_DISCOVERY_SERVICE: prot=normal, INSTALLED
+      com.android.vending.CHECK_LICENSE: prot=normal|instant, INSTALLED
+      com.android.vending.BILLING: prot=normal|instant, INSTALLED
+      com.android.vending.permission.C2D_MESSAGE: prot=signature, INSTALLED
+      com.android.vending.billing.IN_APP_NOTIFY.permission.C2D_MESSAGE: prot=signature, INSTALLED
+      com.android.vending.billing.BILLING_ACCOUNT_SERVICE: prot=signature|privileged, INSTALLED
+
+  Package [com.google.android.gm] (91dc054):
+    userId=10154
+    pkg=Package{73cabfd com.google.android.gm}
+    codePath=/data/app/~~Rn9k_ClEqdXFm6FFo3V5VQ==/com.google.android.gm-JIqJ54mfaDpUi5xxPzwxSg==
+    resourcePath=/data/app/~~Rn9k_ClEqdXFm6FFo3V5VQ==/com.google.android.gm-JIqJ54mfaDpUi5xxPzwxSg==
+    legacyNativeLibraryDir=/data/app/~~Rn9k_ClEqdXFm6FFo3V5VQ==/com.google.android.gm-JIqJ54mfaDpUi5xxPzwxSg==/lib
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=null
+    versionCode=64996418 minSdk=23 targetSdk=35
+    versionName=2025.02.16.727635348.Release
+    splits=[base, config.arm64_v8a, config.en, config.xxhdpi]
+    apkSigningVersion=3
+    applicationInfo=ApplicationInfo{73cabfd com.google.android.gm}
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ALLOW_BACKUP KILL_AFTER_RESTORE RESTORE_ANY_VERSION LARGE_HEAP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_REQUEST_LEGACY_EXTERNAL_STORAGE HAS_DOMAIN_URLS PARTIALLY_DIRECT_BOOT_AWARE PRODUCT PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    queriesIntents=[Intent { act=com.android.setupwizard.action.PARTNER_CUSTOMIZATION }, Intent { act=androidx.enterprise.feedback.action.APP_STATES }, Intent { act=android.media.action.IMAGE_CAPTURE }, Intent { act=android.intent.action.VIEW dat=market:/* }, Intent { act=com.google.android.meet.ADDONS_SUPPORT }, Intent { act=android.intent.action.CALL dat=tel:xx }, Intent { act=android.intent.action.DIAL dat=tel:xx }, Intent { act=android.intent.action.VIEW dat=content://*/* typ=vnd.android.cursor.dir/raw_contact }, Intent { act=android.support.customtabs.action.CustomTabsService }, Intent { act=android.intent.action.VIEW cat=[android.intent.category.BROWSABLE] dat=http://www.example.com/... }, Intent { act=com.android.vending.billing.InAppBillingService.BIND }, Intent { act=com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND }, Intent { act=android.intent.action.SENDTO dat=mailto:xx }, Intent { act=android.intent.action.INSERT dat=content://*/* typ=vnd.android.cursor.item/event }, Intent { act=android.intent.action.VIEW dat=https://chat.google.com/... }, Intent { act=android.intent.action.VIEW dat=content://*/* typ=vnd.google.android.hangouts/* }, Intent { act=android.intent.action.INSERT dat=content://*/* typ=vnd.android.cursor.dir/contact }, Intent { act=android.intent.action.VIEW cat=[android.intent.category.BROWSABLE] dat=https:///... }, Intent { act=android.intent.action.VIEW }, Intent { act=android.intent.action.DIAL }, Intent { act=android.intent.action.SENDTO }, Intent { act=android.media.action.IMAGE_CAPTURE }, Intent { act=android.intent.action.DIAL dat=tel:xx }, Intent { act=android.intent.action.SENDTO dat=smsto:xx }, Intent { act=android.intent.action.VIEW cat=[android.intent.category.DEFAULT] dat=content://*/* typ=*/* }, Intent { act=android.settings.APPLICATION_DETAILS_SETTINGS dat=package:/* }, Intent { act=com.android.exchange.service.EasService }]
+    dataDir=/data/user/0/com.google.android.gm
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      org.apache.http.legacy
+      android.ext.adservices
+      androidx.window.extensions
+      androidx.window.sidecar
+    usesLibraryFiles:
+      /system/framework/org.apache.http.legacy.jar
+    timeStamp=2025-02-27 14:54:20
+    firstInstallTime=2022-05-04 18:33:44
+    lastUpdateTime=2025-02-27 14:56:03
+    installerPackageName=com.android.vending
+    signatures=PackageSignatures{3ea80f2 version:3, signatures:[e3ca78d8], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ALLOW_BACKUP KILL_AFTER_RESTORE RESTORE_ANY_VERSION LARGE_HEAP ]
+    declared permissions:
+      com.google.android.gm.email.permission.READ_ATTACHMENT: prot=signature, INSTALLED
+      com.google.android.gm.email.permission.ACCESS_PROVIDER: prot=signature, INSTALLED
+      com.google.android.gm.email.permission.UPDATE_AUTH_NOTIFICATION: prot=signature, INSTALLED
+      com.google.android.gm.email.permission.GET_WIDGET_UPDATE: prot=signature, INSTALLED
+      com.google.android.gm.permission.READ_GMAIL: prot=signature, INSTALLED
+      com.google.android.gm.permission.WRITE_GMAIL: prot=signature, INSTALLED
+      com.google.android.gm.permission.AUTO_SEND: prot=signature, INSTALLED
+      com.google.android.gm.permission.READ_CONTENT_PROVIDER: prot=dangerous, INSTALLED
+
+  Package [com.google.android.apps.docs] (67249e6):
+    userId=10244
+    pkg=Package{f11bb27 com.google.android.apps.docs}
+    codePath=/data/app/Drive
+    resourcePath=/data/app/Drive
+    legacyNativeLibraryDir=/data/app/Drive/lib
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=null
+    versionCode=205110446 minSdk=23 targetSdk=30
+    versionName=2.20.511.04.46
+    splits=[base]
+    apkSigningVersion=3
+    applicationInfo=ApplicationInfo{f11bb27 com.google.android.apps.docs}
+    flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP KILL_AFTER_RESTORE RESTORE_ANY_VERSION ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE HAS_DOMAIN_URLS PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    queriesIntents=[Intent { act=android.intent.action.VIEW cat=[android.intent.category.DEFAULT] dat=content://*/* typ=*/* }, Intent { act=android.intent.action.VIEW cat=[android.intent.category.DEFAULT] dat=content://*/* typ=*/* }]
+    dataDir=/data/user/0/com.google.android.apps.docs
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      org.apache.http.legacy
+    usesLibraryFiles:
+      /system/framework/org.apache.http.legacy.jar
+    timeStamp=2024-12-06 18:48:57
+    firstInstallTime=2024-12-06 18:48:57
+    lastUpdateTime=2024-12-06 18:48:57
+    signatures=PackageSignatures{8bcc1d4 version:3, signatures:[e3ca78d8], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP KILL_AFTER_RESTORE RESTORE_ANY_VERSION ]
+    declared permissions:
+      com.google.android.apps.docs.permission.READ_MY_DATA: prot=signature, INSTALLED
+      com.google.android.apps.docs.permission.SYNC_STATUS: prot=normal, INSTALLED
+      com.google.android.apps.docs.permission.C2D_MESSAGE: prot=signature, INSTALLED
+    install permissions:
+      android.permission.DOWNLOAD_WITHOUT_NOTIFICATION: granted=true
+      com.google.android.c2dm.permission.RECEIVE: granted=true
+      android.permission.USE_CREDENTIALS: granted=true
+      com.google.android.providers.gsf.permission.READ_GSERVICES: granted=true
+      android.permission.MANAGE_ACCOUNTS: granted=true
+      com.google.android.googleapps.permission.GOOGLE_AUTH.OTHER_SERVICES: granted=true
+      android.permission.NFC: granted=true
+      com.google.android.googleapps.permission.GOOGLE_AUTH.writely: granted=true
+
+  Package [com.google.android.gms] (4b93866):
+    userId=10131
+    sharedUser=SharedUserSetting{e35413d com.google.uid.shared/10131}
+    pkg=Package{8bb8d32 com.google.android.gms}
+    codePath=/data/app/~~kGKvDRoIyHXpb7cpnB9bbg==/com.google.android.gms-q50-jxRcuDSfx1QcCv9_MQ==
+    resourcePath=/data/app/~~kGKvDRoIyHXpb7cpnB9bbg==/com.google.android.gms-q50-jxRcuDSfx1QcCv9_MQ==
+    legacyNativeLibraryDir=/data/app/~~kGKvDRoIyHXpb7cpnB9bbg==/com.google.android.gms-q50-jxRcuDSfx1QcCv9_MQ==/lib
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=armeabi-v7a
+    versionCode=250733022 minSdk=30 targetSdk=34
+    versionName=25.07.33 (150400-728382230)
+    splits=[base, CronetDynamite_installtime, DynamiteLoader_installtime, DynamiteModulesA_installtime, DynamiteModulesC_installtime, GoogleCertificates_installtime, MapsDynamite_installtime, MeasurementDynamite_installtime, config.en, config.xxhdpi]
+    apkSigningVersion=3
+    applicationInfo=ApplicationInfo{8bb8d32 com.google.android.gms}
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ALLOW_BACKUP RESTORE_ANY_VERSION ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_REQUEST_LEGACY_EXTERNAL_STORAGE HAS_DOMAIN_URLS ISOLATED_SPLIT_LOADING PARTIALLY_DIRECT_BOOT_AWARE PRIVILEGED PRODUCT PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    queriesIntents=[Intent { act=com.google.android.apps.safetycore.classification.BIND }, Intent { act=com.android.vending.billing.InAppBillingService.BIND }, Intent { act=android.intent.action.VIEW cat=[android.intent.category.BROWSABLE] dat=https://www.example.com/... }, Intent { act=android.support.customtabs.action.CustomTabsService }]
+    dataDir=/data/user/0/com.google.android.gms
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    dynamic libraries:
+      com.google.android.gms
+    usesOptionalLibraries:
+      org.apache.http.legacy
+      android.ext.adservices
+      com.android.media.remotedisplay
+      com.android.location.provider
+      org.carconnectivity.android.digitalkey.rangingintent
+      org.carconnectivity.android.digitalkey.secureelement
+      org.carconnectivity.android.digitalkey.timesync
+      samsung.uwb
+      wear-sdk
+      androidx.window.extensions
+      androidx.window.sidecar
+      com.google.android.wearable
+      org.apache.http.legacy
+      android.ext.adservices
+    usesLibraryFiles:
+      /system/framework/org.apache.http.legacy.jar
+      /system/framework/com.android.media.remotedisplay.jar
+      /system/framework/com.android.location.provider.jar
+    timeStamp=2025-02-28 19:22:45
+    firstInstallTime=2022-05-04 18:33:44
+    lastUpdateTime=2025-02-28 19:23:12
+    installerPackageName=com.android.vending
+    signatures=PackageSignatures{38c8a83 version:3, signatures:[98deb0ca], past signatures:[e3ca78d8 flags: 17, 98deb0ca flags: 17]}
+    installPermissionsFixed=true
+
+  Package [com.coloros.gamespaceui] (862a211):
+    userId=10252
+    pkg=Package{9865f76 com.coloros.gamespaceui}
+    codePath=/data/app/~~mC_qhMmsTnYVdP4ePCkzXg==/com.coloros.gamespaceui-KnXZRZVLU6T3TJ-yzOF80g==
+    resourcePath=/data/app/~~mC_qhMmsTnYVdP4ePCkzXg==/com.coloros.gamespaceui-KnXZRZVLU6T3TJ-yzOF80g==
+    legacyNativeLibraryDir=/data/app/~~mC_qhMmsTnYVdP4ePCkzXg==/com.coloros.gamespaceui-KnXZRZVLU6T3TJ-yzOF80g==/lib
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=null
+    versionCode=51600090 minSdk=29 targetSdk=31
+    versionName=5.16.0_space
+    splits=[base]
+    apkSigningVersion=3
+    applicationInfo=ApplicationInfo{9865f76 com.coloros.gamespaceui}
+    flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_UNRESIZEABLE ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_REQUEST_LEGACY_EXTERNAL_STORAGE PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    queriesIntents=[Intent { act=android.intent.action.VIEW cat=[android.intent.category.BROWSABLE] dat=*:/* }, Intent { act=android.intent.action.SEND dat=content://*/* typ=image/png }]
+    dataDir=/data/user/0/com.coloros.gamespaceui
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      org.apache.http.legacy
+      com.coloros.statistics
+      androidx.window.extensions
+      androidx.window.sidecar
+    usesLibraryFiles:
+      /system/framework/org.apache.http.legacy.jar
+    timeStamp=2025-02-28 19:15:22
+    firstInstallTime=2024-12-06 18:48:55
+    lastUpdateTime=2025-02-28 19:15:24
+    installerPackageName=com.heytap.market
+    signatures=PackageSignatures{a90c977 version:3, signatures:[d77a025d], past signatures:[fde46a6a flags: 17, d77a025d flags: 17]}
+    installPermissionsFixed=true
+    pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    declared permissions:
+      oplus.permission.GAMES_REMOTE_SERVICE: prot=signature, INSTALLED
+      com.coloros.gamespaceui.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: prot=signature, INSTALLED
+    install permissions:
+      com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE: granted=true
+      com.google.android.c2dm.permission.RECEIVE: granted=true
+      oplus.permission.OPLUS_COMPONENT_SAFE: granted=true
+      android.permission.MODIFY_AUDIO_SETTINGS: granted=true
+      android.permission.CHANGE_NETWORK_STATE: granted=true
+
+  Package [com.android.settings] (ef68716):
+    userId=1000
+    sharedUser=SharedUserSetting{9b608e7 android.uid.system/1000}
+    pkg=Package{5eadee5 com.android.settings}
+    codePath=/system/system_ext/priv-app/Settings
+    resourcePath=/system/system_ext/priv-app/Settings
+    legacyNativeLibraryDir=/system/system_ext/priv-app/Settings/lib
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=null
+    versionCode=7000002 minSdk=26 targetSdk=30
+    versionName=7.0.2
+    splits=[base]
+    apkSigningVersion=3
+    applicationInfo=ApplicationInfo{5eadee5 com.android.settings}
+    flags=[ SYSTEM HAS_CODE ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE DEFAULT_TO_DEVICE_PROTECTED_STORAGE DIRECT_BOOT_AWARE PARTIALLY_DIRECT_BOOT_AWARE PRIVILEGED SYSTEM_EXT PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    queriesPackages=[]
+    dataDir=/data/user_de/0/com.android.settings
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesLibraries:
+      org.apache.http.legacy
+    usesOptionalLibraries:
+      com.coloros.statistics
+    usesLibraryFiles:
+      /system/framework/org.apache.http.legacy.jar
+    timeStamp=2009-01-01 05:30:00
+    firstInstallTime=2009-01-01 05:30:00
+    lastUpdateTime=2009-01-01 05:30:00
+    signatures=PackageSignatures{f08ddba version:3, signatures:[2ad24d4e], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ SYSTEM HAS_CODE ]
+    declared permissions:
+      oplus.permission.settings.RECOVERY_SETTINGS: prot=signature|privileged, INSTALLED
+      com.coloros.fingerprint.ACCESS_FINGERPRINT_DATA: prot=signature|privileged, INSTALLED
+      com.coloros.fingerprint.permission.DELETE_FINGERPRINT: prot=signature|privileged, INSTALLED
+      oppo.permission.settings.SIM_CHANGE: prot=signature|privileged, INSTALLED
+      oppo.permission.sigle.ACCESSIBILITY_SETTINGS: prot=normal, INSTALLED
+      oppo.permission.settings.LAUNCH_FOR_EXPORT: prot=normal, INSTALLED
+      oplus.permission.settings.CHECK_LAUNCH_FOR_EXPORT: prot=normal, INSTALLED
+      oppo.permission.settings.INPUT_VIBRATE_FEEDBACK: prot=normal, INSTALLED
+      oplus.permission.settings.INPUT_CHANGE_SWITCH: prot=normal, INSTALLED
+
+  Package [com.google.android.youtube] (ddf5f87):
+    userId=10153
+    pkg=Package{a0feb4 com.google.android.youtube}
+    codePath=/my_heytap/app/YouTube
+    resourcePath=/my_heytap/app/YouTube
+    legacyNativeLibraryDir=/my_heytap/app/YouTube/lib
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=null
+    versionCode=1523834304 minSdk=23 targetSdk=31
+    versionName=16.41.35
+    splits=[base]
+    apkSigningVersion=0
+    applicationInfo=ApplicationInfo{a0feb4 com.google.android.youtube}
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP KILL_AFTER_RESTORE RESTORE_ANY_VERSION LARGE_HEAP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_REQUEST_LEGACY_EXTERNAL_STORAGE HAS_DOMAIN_URLS PARTIALLY_DIRECT_BOOT_AWARE PRODUCT PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    queriesIntents=[Intent { act=android.intent.action.TTS_SERVICE }, Intent { act=android.support.customtabs.action.CustomTabsService }, Intent { act=android.support.customtabs.action.CustomTabsService }, Intent { act=android.support.customtabs.action.CustomTabsService }, Intent { act=android.support.customtabs.action.CustomTabsService }, Intent { act=android.media.action.IMAGE_CAPTURE }, Intent { act=android.intent.action.PICK dat=content://*/* typ=image/* }, Intent { act=android.intent.action.GET_CONTENT dat=content://*/* typ=image/* }, Intent { act=android.intent.action.VIEW }, Intent { act=android.intent.action.SEND dat=content://*/* typ=text/plain }, Intent { act=android.intent.action.VIEW cat=[android.intent.category.BROWSABLE] dat=http://www.example.com/... }, Intent { act=android.support.customtabs.action.CustomTabsService }]
+    dataDir=/data/user/0/com.google.android.youtube
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      org.apache.http.legacy
+      androidx.window.extensions
+      androidx.window.sidecar
+    timeStamp=2022-05-04 18:33:44
+    firstInstallTime=2022-05-04 18:33:44
+    lastUpdateTime=2022-05-04 18:33:44
+    signatures=PackageSignatures{55f7add version:0, signatures:[], past signatures:[]}
+    installPermissionsFixed=false
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP KILL_AFTER_RESTORE RESTORE_ANY_VERSION LARGE_HEAP ]
+    declared permissions:
+      com.google.android.youtube.permission.C2D_MESSAGE: prot=signature
+    install permissions:
+      com.google.android.c2dm.permission.RECEIVE: granted=true
+      android.permission.USE_CREDENTIALS: granted=true
+      com.google.android.providers.gsf.permission.READ_GSERVICES: granted=true
+      com.google.android.youtube.permission.C2D_MESSAGE: granted=true
+      android.permission.MANAGE_ACCOUNTS: granted=true
+      android.permission.SYSTEM_ALERT_WINDOW: granted=true
+      android.permission.NFC: granted=true
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      com.google.android.gms.permission.AD_ID_NOTIFICATION: granted=true
+
+  Package [com.android.vending] (71c055a):
+    userId=10134
+    pkg=Package{e2be38b com.android.vending}
+    codePath=/my_heytap/priv-app/Phonesky
+    resourcePath=/my_heytap/priv-app/Phonesky
+    legacyNativeLibraryDir=/my_heytap/priv-app/Phonesky/lib
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=null
+    versionCode=82761610 minSdk=21 targetSdk=31
+    versionName=27.6.16-21 [0] [PR] 403434949
+    splits=[base]
+    apkSigningVersion=0
+    applicationInfo=ApplicationInfo{e2be38b com.android.vending}
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP RESTORE_ANY_VERSION ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_REQUEST_LEGACY_EXTERNAL_STORAGE HAS_DOMAIN_URLS PARTIALLY_DIRECT_BOOT_AWARE PRIVILEGED PRODUCT PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    queriesIntents=[Intent { act=android.intent.action.VIEW cat=[android.intent.category.BROWSABLE] dat=http://www.example.com/... }, Intent { act=android.support.customtabs.action.CustomTabsService }]
+    dataDir=/data/user/0/com.android.vending
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      org.apache.http.legacy
+      androidx.window.extensions
+      androidx.window.sidecar
+    timeStamp=2022-05-04 18:33:44
+    firstInstallTime=2022-05-04 18:33:44
+    lastUpdateTime=2022-05-04 18:33:44
+    signatures=PackageSignatures{866c68 version:0, signatures:[], past signatures:[]}
+    installPermissionsFixed=false
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP RESTORE_ANY_VERSION ]
+    declared permissions:
+      com.android.vending.appdiscoveryservice.permission.ACCESS_APP_DISCOVERY_SERVICE: prot=normal
+      com.android.vending.CHECK_LICENSE: prot=normal|instant
+      com.android.vending.BILLING: prot=normal|instant
+      com.android.vending.p2p.APP_INSTALL_API: prot=normal
+      com.android.vending.permission.C2D_MESSAGE: prot=signature
+      com.android.vending.billing.IN_APP_NOTIFY.permission.C2D_MESSAGE: prot=signature
+      com.android.vending.billing.BILLING_ACCOUNT_SERVICE: prot=signature|privileged
+      com.android.vending.billing.ADD_CREDIT_CARD: prot=signature|privileged
+      com.android.vending.TOS_ACKED: prot=signature|privileged
+      com.google.android.finsky.permission.DSE: prot=normal
+      com.android.vending.setup.PLAY_SETUP_SERVICE: prot=normal
+      com.android.vending.setup.PLAY_PROGRESS_BIND: prot=signature
+
+  Package [com.google.android.gm] (989e714):
+    userId=10154
+    pkg=Package{197abbd com.google.android.gm}
+    codePath=/my_heytap/app/Gmail2
+    resourcePath=/my_heytap/app/Gmail2
+    legacyNativeLibraryDir=/my_heytap/app/Gmail2/lib
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=null
+    versionCode=62900470 minSdk=23 targetSdk=31
+    versionName=2021.10.03.404390235.Release
+    splits=[base]
+    apkSigningVersion=0
+    applicationInfo=ApplicationInfo{197abbd com.google.android.gm}
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP KILL_AFTER_RESTORE RESTORE_ANY_VERSION LARGE_HEAP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_REQUEST_LEGACY_EXTERNAL_STORAGE HAS_DOMAIN_URLS PARTIALLY_DIRECT_BOOT_AWARE PRODUCT PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    queriesIntents=[Intent { act=com.android.setupwizard.action.PARTNER_CUSTOMIZATION }, Intent { act=android.media.action.IMAGE_CAPTURE }, Intent { act=android.intent.action.VIEW dat=market:/* }, Intent { act=android.intent.action.DIAL dat=tel:xx }, Intent { act=android.intent.action.SENDTO dat=smsto:xx }, Intent { act=android.intent.action.VIEW cat=[android.intent.category.DEFAULT] dat=content://*/* typ=*/* }, Intent { act=android.settings.APPLICATION_DETAILS_SETTINGS dat=package:/* }, Intent { act=com.android.exchange.service.EasService }, Intent { act=android.intent.action.CALL dat=tel:xx }, Intent { act=android.intent.action.DIAL dat=tel:xx }, Intent { act=android.intent.action.VIEW dat=content://*/* typ=vnd.android.cursor.dir/raw_contact }, Intent { act=android.support.customtabs.action.CustomTabsService }, Intent { act=android.intent.action.VIEW cat=[android.intent.category.BROWSABLE] dat=http://www.example.com/... }, Intent { act=android.intent.action.SENDTO dat=mailto:xx }, Intent { act=android.intent.action.INSERT dat=content://*/* typ=vnd.android.cursor.item/event }, Intent { act=android.intent.action.VIEW dat=https://chat.google.com/... }, Intent { act=android.intent.action.VIEW dat=content://*/* typ=vnd.google.android.hangouts/* }, Intent { act=android.intent.action.INSERT dat=content://*/* typ=vnd.android.cursor.dir/contact }, Intent { act=android.media.action.IMAGE_CAPTURE }, Intent { act=android.intent.action.PICK dat=content://*/* typ=image/* }, Intent { act=android.intent.action.GET_CONTENT dat=content://*/* typ=image/* }, Intent { act=android.intent.action.VIEW }, Intent { act=android.intent.action.VIEW cat=[android.intent.category.BROWSABLE] dat=https:///... }, Intent { act=android.intent.action.VIEW cat=[android.intent.category.BROWSABLE] dat=http://www.example.com/... }, Intent { act=android.support.customtabs.action.CustomTabsService }]
+    dataDir=/data/user/0/com.google.android.gm
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      org.apache.http.legacy
+      androidx.window.extensions
+      androidx.window.sidecar
+    timeStamp=2022-05-04 18:33:44
+    firstInstallTime=2022-05-04 18:33:44
+    lastUpdateTime=2022-05-04 18:33:44
+    signatures=PackageSignatures{515e5b2 version:0, signatures:[], past signatures:[]}
+    installPermissionsFixed=false
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP KILL_AFTER_RESTORE RESTORE_ANY_VERSION LARGE_HEAP ]
+    declared permissions:
+      com.google.android.gm.email.permission.READ_ATTACHMENT: prot=signature
+      com.google.android.gm.email.permission.ACCESS_PROVIDER: prot=signature
+      com.google.android.gm.email.permission.UPDATE_AUTH_NOTIFICATION: prot=signature
+      com.google.android.gm.email.permission.GET_WIDGET_UPDATE: prot=signature
+      com.google.android.gm.permission.READ_GMAIL: prot=signature
+      com.google.android.gm.permission.WRITE_GMAIL: prot=signature
+      com.google.android.gm.permission.AUTO_SEND: prot=signature
+      com.google.android.gm.permission.READ_CONTENT_PROVIDER: prot=dangerous
+      com.google.android.gm.permission.BROADCAST_INTERNAL: prot=signature
+    install permissions:
+      android.permission.DOWNLOAD_WITHOUT_NOTIFICATION: granted=true
+      com.google.android.gm.permission.WRITE_GMAIL: granted=true
+
+  Package [com.google.android.gms] (ef1f62):
+    userId=10131
+    sharedUser=SharedUserSetting{e35413d com.google.uid.shared/10131}
+    pkg=Package{92c68f3 com.google.android.gms}
+    codePath=/my_heytap/priv-app/GmsCore
+    resourcePath=/my_heytap/priv-app/GmsCore
+    legacyNativeLibraryDir=/my_heytap/priv-app/GmsCore/lib
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=armeabi-v7a
+    versionCode=213614046 minSdk=30 targetSdk=31
+    versionName=21.36.14 (150400-395708125)
+    splits=[base]
+    apkSigningVersion=0
+    applicationInfo=ApplicationInfo{92c68f3 com.google.android.gms}
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP RESTORE_ANY_VERSION ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_REQUEST_LEGACY_EXTERNAL_STORAGE HAS_DOMAIN_URLS ISOLATED_SPLIT_LOADING PARTIALLY_DIRECT_BOOT_AWARE PRIVILEGED PRODUCT PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    queriesPackages=[]
+    queriesIntents=[Intent { act=android.intent.action.VIEW cat=[android.intent.category.BROWSABLE] dat=http://www.example.com/... }, Intent { act=android.support.customtabs.action.CustomTabsService }]
+    dataDir=/data/user/0/com.google.android.gms
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    dynamic libraries:
+      com.google.android.gms
+    usesOptionalLibraries:
+      org.apache.http.legacy
+      com.android.media.remotedisplay
+      com.android.location.provider
+      org.carconnectivity.android.digitalkey.secureelement
+      org.carconnectivity.android.digitalkey.timesync
+      com.google.android.ble
+      samsung.uwb
+      androidx.window.extensions
+      androidx.window.sidecar
+      com.google.android.wearable
+    timeStamp=2022-05-04 18:33:44
+    firstInstallTime=2022-05-04 18:33:44
+    lastUpdateTime=2022-05-04 18:33:44
+    signatures=PackageSignatures{ed4e9b0 version:0, signatures:[], past signatures:[]}
+    installPermissionsFixed=false
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP RESTORE_ANY_VERSION ]
+    declared permissions:
+      com.google.android.gms.permission.INTERNAL_BROADCAST: prot=signature

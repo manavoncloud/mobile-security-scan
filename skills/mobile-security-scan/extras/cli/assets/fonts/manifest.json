@@ -1,0 +1,52 @@
+[
+ {
+  "file": "IBMPlexMono-400.woff2",
+  "family": "IBM Plex Mono",
+  "weights": [
+   400
+  ],
+  "kb": 14
+ },
+ {
+  "file": "IBMPlexSans-var.woff2",
+  "family": "IBM Plex Sans",
+  "weights": [
+   400,
+   500,
+   600
+  ],
+  "kb": 45
+ },
+ {
+  "file": "IBMPlexSansCondensed-500.woff2",
+  "family": "IBM Plex Sans Condensed",
+  "weights": [
+   500
+  ],
+  "kb": 19
+ },
+ {
+  "file": "IBMPlexSansCondensed-600.woff2",
+  "family": "IBM Plex Sans Condensed",
+  "weights": [
+   600
+  ],
+  "kb": 19
+ },
+ {
+  "file": "IBMPlexSerif-500.woff2",
+  "family": "IBM Plex Serif",
+  "weights": [
+   500
+  ],
+  "kb": 20
+ },
+ {
+  "file": "IBMPlexSerif-600.woff2",
+  "family": "IBM Plex Serif",
+  "weights": [
+   600
+  ],
+  "kb": 20
+ }
+]

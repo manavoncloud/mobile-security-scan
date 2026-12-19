@@ -1,0 +1,60 @@
+{
+  "name": "mobile-security-scan",
+  "version": "0.9.0",
+  "description": "AI-agent skill that scans a USB-connected Android phone (iPhone in early form) for malware, spyware and stalkerware, shows which apps can learn what about you and send data where, and researches findings live on the web. Read-only, zero setup.",
+  "author": {
+    "name": "manavoncloud",
+    "url": "https://github.com/manavoncloud"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/manavoncloud/mobile-security-scan#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/manavoncloud/mobile-security-scan.git"
+  },
+  "bugs": {
+    "url": "https://github.com/manavoncloud/mobile-security-scan/issues"
+  },
+  "bin": {
+    "mobile-security-scan": "installer/install.js"
+  },
+  "files": [
+    "installer",
+    "skills",
+    "!skills/**/test",
+    ".claude-plugin",
+    "AGENTS.md",
+    "LICENSE",
+    "README.md",
+    "GEMINI.md",
+    "CHANGELOG.md",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "test": "node --test skills/mobile-security-scan/extras/cli/test/core.test.js skills/mobile-security-scan/extras/cli/test/ios.test.js skills/mobile-security-scan/extras/cli/test/guard.test.js skills/mobile-security-scan/extras/cli/test/scan-guard.test.js skills/mobile-security-scan/extras/cli/test/queue.test.js skills/mobile-security-scan/extras/cli/test/doctor.test.js skills/mobile-security-scan/extras/cli/test/android11.test.js skills/mobile-security-scan/extras/cli/test/behavior.test.js skills/mobile-security-scan/extras/cli/test/installer.test.js",
+    "prepublishOnly": "npm test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "agent-skill",
+    "claude-skill",
+    "claude-code-plugin",
+    "android",
+    "malware",
+    "spyware",
+    "stalkerware",
+    "mobile-security",
+    "adb",
+    "privacy",
+    "network-monitoring",
+    "ios",
+    "price-manipulation",
+    "dark-patterns",
+    "agent-skills"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
